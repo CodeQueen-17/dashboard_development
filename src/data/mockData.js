@@ -26,18 +26,18 @@ export const categoryData = [
 ];
 
 export const activities = [
-  { id: 1, user: "Meera S", action: "placed order #1284", time: "2 min ago" },
+  { id: 1, user: "Kiruthia Devi", action: "placed order #1284", time: "2 min ago" },
   { id: 2, user: "Prithika R", action: "updated her profile", time: "18 min ago" },
-  { id: 3, user: "Satheesh K", action: "requested a refund for #1271", time: "1 hr ago" },
-  { id: 4, user: "Ramesh T", action: "left a 5-star review", time: "3 hr ago" },
-  { id: 5, user: "Shantaram P", action: "signed up", time: "5 hr ago" },
+  { id: 3, user: "Harish", action: "requested a refund for #1271", time: "1 hr ago" },
+  { id: 4, user: "Likitha", action: "left a 5-star review", time: "3 hr ago" },
+  { id: 5, user: "Meera", action: "signed up", time: "5 hr ago" },
 ];
 
 export const orders = [
-  { id: "#1284", customer: "Meera S", product: "Wireless headphones", amount: "₹3,499", status: "Delivered" },
-  { id: "#1283", customer: "Vinisha M", product: "Cotton kurta", amount: "₹1,299", status: "Shipped" },
-  { id: "#1282", customer: "Ramesh T", product: "Study lamp", amount: "₹849", status: "Pending" },
+  { id: "#1284", customer: "Meera", product: "Wireless headphones", amount: "₹3,499", status: "Delivered" },
+  { id: "#1283", customer: "Kiruthika Devi", product: "Cotton kurta", amount: "₹1,299", status: "Shipped" },
+  { id: "#1282", customer: "Harish", product: "Study lamp", amount: "₹849", status: "Pending" },
   { id: "#1281", customer: "Prithika R", product: "Python handbook", amount: "₹650", status: "Delivered" },
-  { id: "#1280", customer: "Satheesh K", product: "Smart watch", amount: "₹5,999", status: "Cancelled" },
-  { id: "#1279", customer: "Shantaram P", product: "Backpack", amount: "₹1,799", status: "Shipped" },
+  { id: "#1280", customer: "Likitha", product: "Smart watch", amount: "₹5,999", status: "Cancelled" },
+  { id: "#1279", customer: "Hema", product: "Backpack", amount: "₹1,799", status: "Shipped" },
 ];
