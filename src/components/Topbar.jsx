@@ -53,7 +53,7 @@ export default function Topbar({ active, onNavigate }) {
           >
             <Bell size={18} />
           </button>
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-ink text-xs font-bold text-white">KD</span>
+          <span className="grid h-9 w-9 place-items-center rounded-full bg-ink text-xs font-bold text-white">MJ</span>
           <button
             className="rounded-lg p-2 text-slate-600 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand md:hidden"
             onClick={() => setOpen((v) => !v)}
